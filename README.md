@@ -1,7 +1,9 @@
 # EX01 Developing a Simple Webserver
 
+
 # Date: 04/12/2026
-# AIM:
+
+# AIM
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
 
 # DESIGN STEPS:
